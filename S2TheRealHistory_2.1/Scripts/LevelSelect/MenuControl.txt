@@ -910,7 +910,8 @@ function TRH_EraPage
 	object.value5 = temp0
 	object.value7 = 1
 	// TRH 2.1: fila 24 = WARP POINT 1; debe ser seleccionable.
-	object.value6 = 24
+	// TRH 2.1: sin entradas de Warp Point/Hidden/Proto en el Level Select.
+	object.value6 = 21
 
 	// ---- TRH FIX 5: marca de EPILOGO ----
 	// 1 = pagina 6 [EPILOGO]. El flag se conserva para la historia, pero
@@ -1082,13 +1083,10 @@ function TRH_EraPage
 	AddMenuEntry(MENU_2, "SOUND TEST      ", 1)
 	AddMenuEntry(MENU_2, "                ", 0)
 	AddMenuEntry(MENU_2, "                ", 0)
-	AddMenuEntry(MENU_2, "PROTO@PALACE@ 1", 1)
 	AddMenuEntry(MENU_2, "                ", 0)
 	AddMenuEntry(MENU_2, "                ", 0)
-	// TRH 2.1: Hidden Palace sigue como secreto, en la fila 18.
-	EditMenuEntry(MENU_2, "HIDDEN@PALACE@ 1", 18, 1)
-	// TRH 2.1: Warp Point 1 (Present -> Past).
-	EditMenuEntry(MENU_2, "WARP@POINT@1@@@ 1", 19, 1)
+	AddMenuEntry(MENU_2, "                ", 0)
+	// TRH 2.1: sin entradas especiales en el Level Select.
 
 	CallFunction(TRH_PlayerLabel)
 	object.value3 = 0
