@@ -7,6 +7,26 @@ The project follows a simple release numbering scheme:
 
 ---
 
+## [2.1] — 2026-11-28
+
+### Campaign
+
+- Removed Warp Point 2.
+- Hill Top Act 2 now enters **Hidden Palace**; the emerald in the arena takes you to **Rock World**.
+- Mystic Cave Act 2 now enters **Hidden Palace**; the emerald takes you to **Future**.
+- The **7th Chaos Emerald** now takes you to **Proto Palace**, plays the Olympus video and returns to the next zone.
+- Hidden Palace emerald lowered to floor level and now shows sparkles.
+
+### Systems
+
+- Super Sonic, Super Tails and Super Knuckles can transform in any level with all 7 emeralds and 50 rings.
+- Transformation also works while standing on the ground; Y no longer requires a jump.
+- Base levels keep their original enemies.
+- Level Select: Proto Palace (row 22), Hidden Palace (row 23) and Warp Point 1 (row 24) are selectable.
+- Ruined Present order fixed: Rock World, Oil Ocean, Mystic Cave.
+
+---
+
 ## [2.0] — 2026-11-28
 
 ### Fixes

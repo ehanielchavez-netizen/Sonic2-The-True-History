@@ -7,7 +7,7 @@
 
 Scrapped zones. Reordered eras. One journey through time.
 
-[**Download v2.0**](https://github.com/ehanielchavez-netizen/Sonic2-The-True-History/releases/latest) · [Website](https://ehanielchavez-netizen.github.io/Sonic2-The-True-History/) · [Español](README.es.md) · [Credits](CREDITS.md)
+[**Download v2.1**](https://github.com/ehanielchavez-netizen/Sonic2-The-True-History/releases/latest) · [Website](https://ehanielchavez-netizen.github.io/Sonic2-The-True-History/) · [Español](README.es.md) · [Credits](CREDITS.md)
 
 ![Sonic 2: The True History — Genocide City](docs/assets/genocide-city.png)
 
@@ -81,7 +81,7 @@ A few honest notes:
 
 ---
 
-## What's new in 2.0
+## What's new in 2.1
 
 - **Emerald Hill enemies restored:** Coconuts, Masher, Buzzer, Bee and Snail now stay active in every act, including the epilogue and the return from Hidden Palace.
 - **Ocean Wind music fixed:** the Enchanted Edition theme was rebuilt as a clean OGG and is explicitly started when the stage loads.
@@ -102,9 +102,9 @@ See [CHANGELOG.md](CHANGELOG.md) for the full technical notes.
 
 ### Steps
 
-1. Download the latest **v2.0** release ZIP from the
+1. Download the latest **v2.1** release ZIP from the
    [Releases page](https://github.com/ehanielchavez-netizen/Sonic2-The-True-History/releases/latest).
-2. Extract the folder **`S2TheRealHistory_2.0`** into:
+2. Extract the folder **`S2TheRealHistory_2.1`** into:
 
    ```text
    Sonic2Absolute_1.1.1_EasySetup\Mods\
@@ -134,7 +134,7 @@ for keyboard and controller bindings.
 
 - **Blue Ocean** is Hydrocity with a different name; it is not a new level.
 - **Genocide City 2** is not included.
-- **Genocide City Star Posts are disabled in 2.0** because of a checkpoint bug.
+- **Genocide City Star Posts are disabled in 2.1** because of a checkpoint bug.
   Act 1 and Act 2 remain playable, and Act 2 has a goal post.
 - **Genocide City Act 2** uses the GCZ source layout available for this release;
   it is not a completely original Act 2.
@@ -144,8 +144,8 @@ for keyboard and controller bindings.
   were not overwritten.
 
 More details are in the in-game readmes:
-[English](S2TheRealHistory_2.0/readme_us.txt) ·
-[Spanish](S2TheRealHistory_2.0/readme_esp.txt).
+[English](S2TheRealHistory_2.1/readme_us.txt) ·
+[Spanish](S2TheRealHistory_2.1/readme_esp.txt).
 
 ---
 

@@ -7,7 +7,7 @@
 
 Zonas descartadas. Eras reordenadas. Un viaje a través del tiempo.
 
-[**Descargar v2.0**](https://github.com/ehanielchavez-netizen/Sonic2-The-True-History/releases/latest) · [Sitio web](https://ehanielchavez-netizen.github.io/Sonic2-The-True-History/es.html) · [English](README.md) · [Créditos](CREDITS.md)
+[**Descargar v2.1**](https://github.com/ehanielchavez-netizen/Sonic2-The-True-History/releases/latest) · [Sitio web](https://ehanielchavez-netizen.github.io/Sonic2-The-True-History/es.html) · [English](README.md) · [Créditos](CREDITS.md)
 
 ![Sonic 2: The True History — Genocide City](docs/assets/genocide-city.png)
 
@@ -82,7 +82,7 @@ Notas importantes y honestas:
 
 ---
 
-## Novedades de la versión 2.0
+## Novedades de la versión 2.1
 
 - **Enemigos de Emerald Hill restaurados:** Coconuts, Masher, Buzzer, Bee y Snail permanecen activos en todos los actos, incluido el epílogo y el regreso desde Hidden Palace.
 - **Música de Ocean Wind corregida:** el tema de Enchanted Edition se reconstruyó como un OGG limpio y se fuerza su reproducción al cargar la zona.
@@ -103,9 +103,9 @@ Consulta [CHANGELOG.md](CHANGELOG.md) para las notas técnicas completas.
 
 ### Pasos
 
-1. Descarga el ZIP de la última versión **v2.0** desde la
+1. Descarga el ZIP de la última versión **v2.1** desde la
    [página de Releases](https://github.com/ehanielchavez-netizen/Sonic2-The-True-History/releases/latest).
-2. Extrae la carpeta **`S2TheRealHistory_2.0`** dentro de:
+2. Extrae la carpeta **`S2TheRealHistory_2.1`** dentro de:
 
    ```text
    Sonic2Absolute_1.1.1_EasySetup\Mods\
@@ -135,7 +135,7 @@ juego para configurar teclado y mando.
 
 - **Blue Ocean** es Hydrocity con otro nombre; no es un nivel nuevo.
 - **Genocide City 2** no está incluido.
-- **Los Star Posts de Genocide City están desactivados en la 2.0** por un bug de
+- **Los Star Posts de Genocide City están desactivados en la 2.1** por un bug de
   checkpoints. Los actos 1 y 2 siguen siendo jugables, y el Acto 2 tiene un poste
   de meta.
 - **El Acto 2 de Genocide City** usa el layout disponible en la fuente GCZ para
@@ -147,8 +147,8 @@ juego para configurar teclado y mando.
   sobrescribieron los archivos base.
 
 Más detalles en los readmes dentro del mod:
-[Inglés](S2TheRealHistory_2.0/readme_us.txt) ·
-[Español](S2TheRealHistory_2.0/readme_esp.txt).
+[Inglés](S2TheRealHistory_2.1/readme_us.txt) ·
+[Español](S2TheRealHistory_2.1/readme_esp.txt).
 
 ---
 
