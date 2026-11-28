@@ -82,6 +82,10 @@ event ObjectMain
 		temp0 |= checkResult
 		checkEqual(inputPress.buttonC, 1)
 		temp0 |= checkResult
+		checkEqual(inputPress.buttonZ, 1)
+		temp0 |= checkResult
+		checkEqual(inputPress.buttonY, 1)
+		temp0 |= checkResult
 		checkEqual(inputPress.start, 1)
 		temp0 |= checkResult
 		
