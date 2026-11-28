@@ -1766,7 +1766,9 @@ function PlayerObject_ShieldAbilities
 	end if
 	
 	if object.value35 == 1
-		if inputPress.buttonY == 1
+		temp1 = inputPress.buttonY
+		temp1 |= inputPress.buttonZ
+		if temp1 == 1
 			CheckEqual(specialStage.emeralds, 127)
 			temp0 = checkResult
 			CheckNotEqual(PlayerObject_SuperState, 1)
@@ -1899,7 +1901,9 @@ end function
 
 function PlayerObject_StartTailsFlight
 	if object.value35 == 1
-		if inputPress.buttonY == 1
+		temp1 = inputPress.buttonY
+		temp1 |= inputPress.buttonZ
+		if temp1 == 1
 			CheckEqual(specialStage.emeralds, 127)
 			temp0 = checkResult
 			CheckNotEqual(PlayerObject_SuperState, 1)
@@ -1935,7 +1939,9 @@ end function
 
 function PlayerObject_StartKnuxGlide
 	if object.value35 == 1
-		if inputPress.buttonY == 1
+		temp1 = inputPress.buttonY
+		temp1 |= inputPress.buttonZ
+		if temp1 == 1
 			CheckEqual(specialStage.emeralds, 127)
 			temp0 = checkResult
 			CheckNotEqual(PlayerObject_SuperState, 1)
@@ -4267,6 +4273,8 @@ event ObjectMain
 				if object.gravity == GRAVITY_GROUND
 					temp1 = inputPress.buttonY
 					temp1 |= inputDown.buttonY
+					temp1 |= inputPress.buttonZ
+					temp1 |= inputDown.buttonZ
 					if temp1 == 1
 						CheckEqual(specialStage.emeralds, 127)
 						temp0 = checkResult
