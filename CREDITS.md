@@ -56,8 +56,8 @@ permission or endorsement is claimed.
 
 - Genocide City and Dust Hill data used as a base and during integration
   testing.
-- Original mod by **coolguy98**; S2AE version by **Alice the ironic gaymer
-  qween**.
+- Original mod by **Coolguy6843** (credited in earlier versions as
+  coolguy98); S2AE version by **Alice the ironic gaymer qween**.
 
 ### Sonic Dreamy Skies
 

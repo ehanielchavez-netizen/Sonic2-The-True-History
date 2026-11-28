@@ -162,7 +162,8 @@ CREDITOS Y FUENTES
 
 - Dust Hill & Genocide City Over SS And CC:
   datos de Genocide City / Dust Hill usados como base y durante las
-  pruebas de integracion.
+  pruebas de integracion. Mod original de Coolguy6843
+  (acreditado antes como coolguy98).
 
 - Sonic 2 Absolute EXTREME:
   Acts de Metropolis usados durante las pruebas de Genocide City 2.

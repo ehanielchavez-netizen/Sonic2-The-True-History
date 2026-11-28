@@ -171,7 +171,7 @@ Gracias especiales a:
 - **Sonic Dreamy Skies** — pistas de música Super.
 - **Hydrocity Zone (BETA)** y los autores originales de Hydrocity.
 - **Dust Hill & Genocide City Over SS And CC** — datos de Genocide City / Dust
-  Hill. Mod original de coolguy98; versión S2AE de Alice the ironic gaymer qween.
+  Hill. Mod original de Coolguy6843 (acreditado antes como coolguy98); versión S2AE de Alice the ironic gaymer qween.
 - **Sonic 2 Absolute EXTREME** — Actos de Metropolis usados durante las pruebas.
 - **Masato Nakamura, SEGA y la comunidad musical de Sonic** — música original y
   remixes.
