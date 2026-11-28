@@ -4408,13 +4408,10 @@ event ObjectMain
 			end if
 		else
 			if PlayerObject_SuperState == 1
-				if object.animation != ANI_SUPER_TRANSFORM
-					if saved.Supercancel == 1
-						CheckCurrentStageFolder("Ending")
-						if checkResult == 0
-							PlayerObject_SuperState = 2
-						end if
-					end if
+				// TRH 2.1: Y cancela Super siempre.
+				CheckCurrentStageFolder("Ending")
+				if checkResult == 0
+					PlayerObject_SuperState = 2
 				end if
 			end if
 		end if
