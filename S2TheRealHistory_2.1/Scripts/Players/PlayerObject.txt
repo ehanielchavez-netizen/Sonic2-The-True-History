@@ -4338,6 +4338,27 @@ event ObjectMain
 		if object.gravity == GRAVITY_GROUND
 			object.value35 = 0
 		end if
+		// TRH 2.1: transformación en el suelo en la RAMA NORMAL de juego.
+		if object.entityPos == 0
+			if object.gravity == GRAVITY_GROUND
+				temp1 = inputPress.buttonY
+				temp1 |= inputDown.buttonY
+				temp1 |= inputPress.buttonZ
+				temp1 |= inputDown.buttonZ
+				if temp1 == 1
+					CheckEqual(specialStage.emeralds, 127)
+					temp0 = checkResult
+					CheckNotEqual(PlayerObject_SuperState, 1)
+					temp0 &= checkResult
+					CheckNotEqual(object[30].type, TypeName[Act Finish])
+					temp0 &= checkResult
+					if temp0 == 1
+						currentPlayer = object.entityPos
+						CallFunction(PlayerObject_SuperTransform)
+					end if
+				end if
+			end if
+		end if
 		CallFunction(object.state)
 		ProcessAnimation()
 		if object.entityPos == screen.cameraTarget
