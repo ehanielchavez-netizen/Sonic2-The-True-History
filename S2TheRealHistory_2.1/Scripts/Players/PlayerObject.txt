@@ -555,10 +555,7 @@ function PlayerObject_ProcessSuperState
 		PlayerObject_value1++
 		if PlayerObject_value1 == 60
 			PlayerObject_value1 = 0
-			// TRH 2.1: Super con 0 anillos; sin autodesactivacion.
-			if object.value0 > 0
-				object.value0--
-			end if
+			// TRH 2.1: Super NO consume anillos.
 		end if
 	end if
 	if PlayerObject_SuperState == 2
