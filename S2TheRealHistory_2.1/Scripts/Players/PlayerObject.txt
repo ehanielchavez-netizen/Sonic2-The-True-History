@@ -4394,7 +4394,9 @@ event ObjectMain
 	end if
 	CallFunction(PlayerObject_ProcessSuperState)
 		
-	if inputPress.buttonY == 1
+	temp1 = inputPress.buttonY
+	temp1 |= inputDown.buttonY
+	if temp1 == 1
 		if options.gameMode == 2
 			if stage.timeEnabled == 1
 				stage.timeEnabled = 0
@@ -4406,14 +4408,10 @@ event ObjectMain
 				object.value7 = 80
 				screen.cameraEnabled = 0			
 			end if
-		else
-			if PlayerObject_SuperState == 1
-				// TRH 2.1: Y cancela Super siempre.
-				CheckCurrentStageFolder("Ending")
-				if checkResult == 0
-					PlayerObject_SuperState = 2
-				end if
-			end if
+		end if
+		if PlayerObject_SuperState == 1
+			// TRH 2.1: Y cancela Super siempre, también mantenida.
+			PlayerObject_SuperState = 2
 		end if
 	end if		
 end event
