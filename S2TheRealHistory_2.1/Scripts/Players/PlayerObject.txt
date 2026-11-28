@@ -1766,9 +1766,7 @@ function PlayerObject_ShieldAbilities
 	end if
 	
 	if object.value35 == 1
-		temp1 = inputPress.buttonY
-		temp1 |= inputPress.buttonZ
-		if temp1 == 1
+		if inputPress.buttonZ == 1
 			CheckEqual(specialStage.emeralds, 127)
 			temp0 = checkResult
 			CheckNotEqual(PlayerObject_SuperState, 1)
@@ -1901,9 +1899,7 @@ end function
 
 function PlayerObject_StartTailsFlight
 	if object.value35 == 1
-		temp1 = inputPress.buttonY
-		temp1 |= inputPress.buttonZ
-		if temp1 == 1
+		if inputPress.buttonZ == 1
 			CheckEqual(specialStage.emeralds, 127)
 			temp0 = checkResult
 			CheckNotEqual(PlayerObject_SuperState, 1)
@@ -1939,9 +1935,7 @@ end function
 
 function PlayerObject_StartKnuxGlide
 	if object.value35 == 1
-		temp1 = inputPress.buttonY
-		temp1 |= inputPress.buttonZ
-		if temp1 == 1
+		if inputPress.buttonZ == 1
 			CheckEqual(specialStage.emeralds, 127)
 			temp0 = checkResult
 			CheckNotEqual(PlayerObject_SuperState, 1)
@@ -4271,9 +4265,7 @@ event ObjectMain
 			// TRH 2.1: transformación también en el suelo, sin saltar.
 			if object.entityPos == 0
 				if object.gravity == GRAVITY_GROUND
-					temp1 = inputPress.buttonY
-					temp1 |= inputDown.buttonY
-					temp1 |= inputPress.buttonZ
+					temp1 = inputPress.buttonZ
 					temp1 |= inputDown.buttonZ
 					if temp1 == 1
 						CheckEqual(specialStage.emeralds, 127)
@@ -4692,6 +4684,8 @@ end function
 
 event ObjectStartup
 	//ReadSaveRAM()
+	// TRH 2.1: Y cancela Super; T transforma.
+	saved.Supercancel = 1
 	playerCount = 0
 	foreach (TypeName[Player Object], arrayPos0, ALL_ENTITIES)
 		screen.cameraEnabled = 1
