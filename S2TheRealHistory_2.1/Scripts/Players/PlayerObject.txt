@@ -4330,9 +4330,7 @@ event ObjectMain
 		// TRH 2.1: transformación en el suelo en la RAMA NORMAL de juego.
 		if object.entityPos == 0
 			if object.gravity == GRAVITY_GROUND
-				temp1 = inputPress.buttonY
-				temp1 |= inputDown.buttonY
-				temp1 |= inputPress.buttonZ
+				temp1 = inputPress.buttonZ
 				temp1 |= inputDown.buttonZ
 				if temp1 == 1
 					CheckEqual(specialStage.emeralds, 127)
