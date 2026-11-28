@@ -4272,7 +4272,9 @@ event ObjectMain
 			// TRH 2.1: transformación también en el suelo, sin saltar.
 			if object.entityPos == 0
 				if object.gravity == GRAVITY_GROUND
-					if inputPress.buttonY == 1
+					temp1 = inputPress.buttonY
+					temp1 |= inputDown.buttonY
+					if temp1 == 1
 						CheckEqual(specialStage.emeralds, 127)
 						temp0 = checkResult
 						CheckGreater(object.value0, 49)
