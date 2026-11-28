@@ -555,10 +555,9 @@ function PlayerObject_ProcessSuperState
 		PlayerObject_value1++
 		if PlayerObject_value1 == 60
 			PlayerObject_value1 = 0
-			object.value0--
-			if object.value0 <= 0
-				object.value0 = 0
-				PlayerObject_SuperState = 2
+			// TRH 2.1: Super con 0 anillos; sin autodesactivacion.
+			if object.value0 > 0
+				object.value0--
 			end if
 		end if
 	end if
@@ -1770,8 +1769,6 @@ function PlayerObject_ShieldAbilities
 		if inputPress.buttonY == 1
 			CheckEqual(specialStage.emeralds, 127)
 			temp0 = checkResult
-			CheckGreater(object.value0, 49)
-			temp0 &= checkResult
 			CheckNotEqual(PlayerObject_SuperState, 1)
 			temp0 &= checkResult
 			CheckNotEqual(object[30].type, TypeName[Act Finish])
@@ -1905,8 +1902,6 @@ function PlayerObject_StartTailsFlight
 		if inputPress.buttonY == 1
 			CheckEqual(specialStage.emeralds, 127)
 			temp0 = checkResult
-			CheckGreater(object.value0, 49)
-			temp0 &= checkResult
 			CheckNotEqual(PlayerObject_SuperState, 1)
 			temp0 &= checkResult
 			CheckNotEqual(object[30].type, TypeName[Act Finish])
@@ -1943,8 +1938,6 @@ function PlayerObject_StartKnuxGlide
 		if inputPress.buttonY == 1
 			CheckEqual(specialStage.emeralds, 127)
 			temp0 = checkResult
-			CheckGreater(object.value0, 49)
-			temp0 &= checkResult
 			CheckNotEqual(PlayerObject_SuperState, 1)
 			temp0 &= checkResult
 			CheckNotEqual(object[30].type, TypeName[Act Finish])
@@ -4277,8 +4270,6 @@ event ObjectMain
 					if temp1 == 1
 						CheckEqual(specialStage.emeralds, 127)
 						temp0 = checkResult
-						CheckGreater(object.value0, 49)
-						temp0 &= checkResult
 						CheckNotEqual(PlayerObject_SuperState, 1)
 						temp0 &= checkResult
 						CheckNotEqual(object[30].type, TypeName[Act Finish])
