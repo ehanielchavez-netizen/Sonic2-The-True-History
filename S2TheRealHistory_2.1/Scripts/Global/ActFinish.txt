@@ -730,7 +730,9 @@ event ObjectMain
 			saveRAM[arrayPos1] = player.continues
 			WriteSaveRAM()
 			stage.activeList = 1
-			stage.listPos = TRH_vidTarget
+			// TRH 2.1: Warp Point 1 siempre debe cargar PAST / Tropical Sun.
+			// No usar TRH_vidTarget aquí; podía quedar con la zona actual.
+			stage.listPos = 10
 			LoadStage()
 		end if
 		break

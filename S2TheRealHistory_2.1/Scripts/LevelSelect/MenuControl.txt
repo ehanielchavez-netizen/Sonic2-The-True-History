@@ -827,11 +827,10 @@ event ObjectMain
 		if TRH_mvidFrame >= TRH_mvidTotal
 			StopMusic()
 			TRH_mvidActive = 0
-			if TRH_mvidTarget == 20
-				saveRAM[2009] = 0
-			end if
+			// TRH 2.1: Warp Point 1 siempre debe cargar PAST / Tropical Sun.
+			saveRAM[2009] = 0
 			stage.activeList = 1
-			stage.listPos = TRH_mvidTarget
+			stage.listPos = 10
 			LoadStage()
 		end if
 		break
