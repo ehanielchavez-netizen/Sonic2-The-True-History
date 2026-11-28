@@ -7,6 +7,18 @@ The project follows a simple release numbering scheme:
 
 ---
 
+## [2.2] — 2026-11-28
+
+### Credits
+
+- Added **Coolguy6843** as the original author of **Dust Hill & Genocide City
+  Over SS And CC** (previously credited as coolguy98).
+- Updated the in-game readmes, GitHub credits and GameBanana credits.
+
+No gameplay changes from 2.1 are reverted in this release.
+
+---
+
 ## [2.1] — 2026-11-28
 
 ### Campaign

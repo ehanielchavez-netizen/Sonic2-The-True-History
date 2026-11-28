@@ -7,7 +7,7 @@
 
 Zonas descartadas. Eras reordenadas. Un viaje a través del tiempo.
 
-[**Descargar v2.1**](https://github.com/ehanielchavez-netizen/Sonic2-The-True-History/releases/latest) · [Sitio web](https://ehanielchavez-netizen.github.io/Sonic2-The-True-History/es.html) · [English](README.md) · [Créditos](CREDITS.md)
+[**Descargar v2.2**](https://github.com/ehanielchavez-netizen/Sonic2-The-True-History/releases/latest) · [Sitio web](https://ehanielchavez-netizen.github.io/Sonic2-The-True-History/es.html) · [English](README.md) · [Créditos](CREDITS.md)
 
 ![Sonic 2: The True History — Genocide City](docs/assets/genocide-city.png)
 
@@ -103,9 +103,9 @@ Consulta [CHANGELOG.md](CHANGELOG.md) para las notas técnicas completas.
 
 ### Pasos
 
-1. Descarga el ZIP de la última versión **v2.1** desde la
+1. Descarga el ZIP de la última versión **v2.2** desde la
    [página de Releases](https://github.com/ehanielchavez-netizen/Sonic2-The-True-History/releases/latest).
-2. Extrae la carpeta **`S2TheRealHistory_2.1`** dentro de:
+2. Extrae la carpeta **`S2TheRealHistory_2.2`** dentro de:
 
    ```text
    Sonic2Absolute_1.1.1_EasySetup\Mods\
@@ -147,8 +147,8 @@ juego para configurar teclado y mando.
   sobrescribieron los archivos base.
 
 Más detalles en los readmes dentro del mod:
-[Inglés](S2TheRealHistory_2.1/readme_us.txt) ·
-[Español](S2TheRealHistory_2.1/readme_esp.txt).
+[Inglés](S2TheRealHistory_2.2/readme_us.txt) ·
+[Español](S2TheRealHistory_2.2/readme_esp.txt).
 
 ---
 
