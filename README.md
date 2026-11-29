@@ -7,7 +7,7 @@
 
 Scrapped zones. Reordered eras. One journey through time.
 
-[**Download v2.2**](https://github.com/ehanielchavez-netizen/Sonic2-The-True-History/releases/latest) · [Website](https://ehanielchavez-netizen.github.io/Sonic2-The-True-History/) · [Español](README.es.md) · [Credits](CREDITS.md)
+[**Download v2.3**](https://github.com/ehanielchavez-netizen/Sonic2-The-True-History/releases/latest) · [Website](https://ehanielchavez-netizen.github.io/Sonic2-The-True-History/) · [Español](README.es.md) · [Credits](CREDITS.md)
 
 ![Sonic 2: The True History — Genocide City](docs/assets/genocide-city.png)
 
@@ -81,8 +81,10 @@ A few honest notes:
 
 ---
 
-## What's new in 2.1
+## What's new in 2.3
 
+- **Ground transformation:** press **W** with 7 emeralds and 50 rings to transform or cancel; a short cooldown prevents spam.
+- **Level Select reordered:** Present → Past → Ruined → Future → Last Battle.
 - **Emerald Hill enemies restored:** Coconuts, Masher, Buzzer, Bee and Snail now stay active in every act, including the epilogue and the return from Hidden Palace.
 - **Ocean Wind music fixed:** the Enchanted Edition theme was rebuilt as a clean OGG and is explicitly started when the stage loads.
 - Kept the 1.5 campaign route, the Genocide City Act 2 transition, the restored turrets and the Death Egg remix.
@@ -102,9 +104,9 @@ See [CHANGELOG.md](CHANGELOG.md) for the full technical notes.
 
 ### Steps
 
-1. Download the latest **v2.2** release ZIP from the
+1. Download the latest **v2.3** release ZIP from the
    [Releases page](https://github.com/ehanielchavez-netizen/Sonic2-The-True-History/releases/latest).
-2. Extract the folder **`S2TheRealHistory_2.2`** into:
+2. Extract the folder **`S2TheRealHistory_2.3`** into:
 
    ```text
    Sonic2Absolute_1.1.1_EasySetup\Mods\
@@ -144,8 +146,8 @@ for keyboard and controller bindings.
   were not overwritten.
 
 More details are in the in-game readmes:
-[English](S2TheRealHistory_2.2/readme_us.txt) ·
-[Spanish](S2TheRealHistory_2.2/readme_esp.txt).
+[English](S2TheRealHistory_2.3/readme_us.txt) ·
+[Spanish](S2TheRealHistory_2.3/readme_esp.txt).
 
 ---
 

@@ -7,7 +7,7 @@
 
 Zonas descartadas. Eras reordenadas. Un viaje a través del tiempo.
 
-[**Descargar v2.2**](https://github.com/ehanielchavez-netizen/Sonic2-The-True-History/releases/latest) · [Sitio web](https://ehanielchavez-netizen.github.io/Sonic2-The-True-History/es.html) · [English](README.md) · [Créditos](CREDITS.md)
+[**Descargar v2.3**](https://github.com/ehanielchavez-netizen/Sonic2-The-True-History/releases/latest) · [Sitio web](https://ehanielchavez-netizen.github.io/Sonic2-The-True-History/es.html) · [English](README.md) · [Créditos](CREDITS.md)
 
 ![Sonic 2: The True History — Genocide City](docs/assets/genocide-city.png)
 
@@ -82,8 +82,10 @@ Notas importantes y honestas:
 
 ---
 
-## Novedades de la versión 2.1
+## Novedades de la versión 2.3
 
+- **Transformación en el suelo:** pulsa **W** con 7 esmeraldas y 50 anillos para transformarte o cancelar; un breve enfriamiento evita abusar.
+- **Level Select reordenado:** Present → Past → Ruined → Future → Last Battle.
 - **Enemigos de Emerald Hill restaurados:** Coconuts, Masher, Buzzer, Bee y Snail permanecen activos en todos los actos, incluido el epílogo y el regreso desde Hidden Palace.
 - **Música de Ocean Wind corregida:** el tema de Enchanted Edition se reconstruyó como un OGG limpio y se fuerza su reproducción al cargar la zona.
 - Se mantienen la ruta de la 1.5, la transición al Acto 2 de Genocide City, las torretas restauradas y el remix de Death Egg.
@@ -103,9 +105,9 @@ Consulta [CHANGELOG.md](CHANGELOG.md) para las notas técnicas completas.
 
 ### Pasos
 
-1. Descarga el ZIP de la última versión **v2.2** desde la
+1. Descarga el ZIP de la última versión **v2.3** desde la
    [página de Releases](https://github.com/ehanielchavez-netizen/Sonic2-The-True-History/releases/latest).
-2. Extrae la carpeta **`S2TheRealHistory_2.2`** dentro de:
+2. Extrae la carpeta **`S2TheRealHistory_2.3`** dentro de:
 
    ```text
    Sonic2Absolute_1.1.1_EasySetup\Mods\
@@ -147,8 +149,8 @@ juego para configurar teclado y mando.
   sobrescribieron los archivos base.
 
 Más detalles en los readmes dentro del mod:
-[Inglés](S2TheRealHistory_2.2/readme_us.txt) ·
-[Español](S2TheRealHistory_2.2/readme_esp.txt).
+[Inglés](S2TheRealHistory_2.3/readme_us.txt) ·
+[Español](S2TheRealHistory_2.3/readme_esp.txt).
 
 ---
 

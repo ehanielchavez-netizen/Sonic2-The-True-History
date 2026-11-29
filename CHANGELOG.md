@@ -7,6 +7,21 @@ The project follows a simple release numbering scheme:
 
 ---
 
+## [2.3] — 2026-11-29
+
+### Systems
+
+- Super transformation now works while standing on the ground.
+- Press **W** to transform or cancel; a short cooldown prevents repeated toggling.
+- Level Select reordered to **Present → Past → Ruined → Future → Last Battle**.
+
+### Package
+
+- Rebuilt from the 2.2 release for **Sonic 2 Absolute 1.1.1 Easy Setup**.
+- Kept the 2.1 campaign changes, the 2.2 credits and the existing save data.
+
+---
+
 ## [2.2] — 2026-11-28
 
 ### Credits
