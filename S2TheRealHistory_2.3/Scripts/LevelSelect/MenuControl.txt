@@ -352,41 +352,38 @@ end function
 	// El WARP POINT de cada pagina cambia de epoca con Izq/Dcha.
 	// ------------------------------------------------------------------
 public table TRH_zoneCount_table0
-	10, 10, 7, 8, 3
+	10, 8, 6, 6, 3
 end table
 
 public table TRH_zoneOff_table0
-	0, 10, 20, 27, 35
+	0, 10, 18, 24, 30
 end table
 
 public table TRH_zoneListPos_table0
-	// PRESENT
+	// PAGINA 0 (PRESENT) - indices de la lista de stages (uno por acto)
 	0, 1,
 	2, 3,
 	4, 5,
 	6, 7,
 	8, 9,
 
-	// PAST
+	// PAGINA 1 (PAST)
 	10, 11,
 	12, 13,
 	14, 15,
 	16, 17,
+
+	// PAGINA 2 (RUINED PRESENT)
 	24, 25,
-
-	// RUINED PRESENT
-	20, 21,
 	22, 23,
-	18, 19,
-	35,
+	20, 21,
 
-	// FUTURE
+	// PAGINA 3 (FUTURE)
 	26, 27,
 	28, 29,
 	30, 46,
-	47, 48,
 
-	// LAST BATTLE
+	// PAGINA 4 (LAST BATTLE)
 	34, 31, 32
 end table
 
@@ -1040,18 +1037,15 @@ function TRH_EraPage
 		AddMenuEntry(MENU_1, "2", 1)
 		AddMenuEntry(MENU_1, "HILL@TOP@@@@@@ 1", 1)
 		AddMenuEntry(MENU_1, "2", 1)
-		AddMenuEntry(MENU_1, "ROCK@WORLD@@@@ 1", 1)
-		AddMenuEntry(MENU_1, "2", 1)
 		break
 	case 2 // RUINED PRESENT
 		AddMenuEntry(MENU_1, "[RUINED PRESENT]   ", 0)
-		AddMenuEntry(MENU_1, "DUST@HILL@@@@@ 1", 1)
+		AddMenuEntry(MENU_1, "ROCK@WORLD@@@@ 1", 1)
 		AddMenuEntry(MENU_1, "2", 1)
 		AddMenuEntry(MENU_1, "OIL@OCEAN@@@@@ 1", 1)
 		AddMenuEntry(MENU_1, "2", 1)
-		AddMenuEntry(MENU_1, "ROCKY@WINTER@@ 1", 1)
+		AddMenuEntry(MENU_1, "MYSTIC@CAVE@@@ 1", 1)
 		AddMenuEntry(MENU_1, "2", 1)
-		AddMenuEntry(MENU_1, "HIDDEN@PALACE@ 1", 1)
 		break
 	case 3 // FUTURE
 		AddMenuEntry(MENU_1, "[FUTURE]           ", 0)
@@ -1059,9 +1053,7 @@ function TRH_EraPage
 		AddMenuEntry(MENU_1, "2", 1)
 		AddMenuEntry(MENU_1, "CHEMICAL@PLANT 1", 1)
 		AddMenuEntry(MENU_1, "2", 1)
-		AddMenuEntry(MENU_1, "GENOCIDE@CITY@1 1", 1)
-		AddMenuEntry(MENU_1, "2", 1)
-		AddMenuEntry(MENU_1, "GENOCIDE@CITY@2 1", 1)
+		AddMenuEntry(MENU_1, "GENOCIDE@CITY@ 1", 1)
 		AddMenuEntry(MENU_1, "2", 1)
 		break
 	case 4 // LAST BATTLE
